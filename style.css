@@ -1,0 +1,38 @@
+
+body{
+    background:#0a0a0a;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+section{
+    padding:80px 0;
+}
+
+.hero{
+    background:url("./images/img1.jpg") center/cover no-repeat;
+    height:90vh;
+    display:flex;
+    align-items:center;
+
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:bold;
+    color: rgb(24, 27, 1);
+}
+
+.hero p{
+    color:rgb(162, 7, 7)
+}
+
+#img2{
+    width: 500px;
+    margin-left: 300px;
+    
+}
+footer{
+    background:#000;
+    margin-bottom: 0px;
+}
